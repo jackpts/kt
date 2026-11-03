@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0efd79482e639ab392b8795b7cca4085",
+    "content-hash": "da20cb64cc3f7e42163c10ff565e531e",
     "packages": [
         {
             "name": "doctrine/annotations",
@@ -3093,16 +3093,16 @@
         },
         {
             "name": "symfony/symfony",
-            "version": "v5.4.53",
+            "version": "v5.4.55",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/symfony.git",
-                "reference": "6436e377f7a82a1e7b120da519c7c96a154ece2a"
+                "reference": "135fe3ce2fd00479200096ec3ae6cbf48cd6a0c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/symfony/zipball/6436e377f7a82a1e7b120da519c7c96a154ece2a",
-                "reference": "6436e377f7a82a1e7b120da519c7c96a154ece2a",
+                "url": "https://api.github.com/repos/symfony/symfony/zipball/135fe3ce2fd00479200096ec3ae6cbf48cd6a0c1",
+                "reference": "135fe3ce2fd00479200096ec3ae6cbf48cd6a0c1",
                 "shasum": ""
             },
             "require": {
@@ -3225,7 +3225,7 @@
                 "async-aws/ses": "^1.0",
                 "async-aws/sns": "^1.0",
                 "async-aws/sqs": "^1.0|^2.0",
-                "cache/integration-tests": "dev-master",
+                "cache/integration-tests": "^0.18",
                 "doctrine/annotations": "^1.13.1|^2",
                 "doctrine/cache": "^1.11|^2.0",
                 "doctrine/collections": "^1.0|^2.0",
@@ -3246,7 +3246,7 @@
                 "psr/http-client": "^1.0",
                 "psr/simple-cache": "^1.0|^2.0",
                 "symfony/mercure-bundle": "^0.3",
-                "symfony/phpunit-bridge": "^5.4|^6.0|^7.0",
+                "symfony/phpunit-bridge": "^6.4.45|^7.4.18",
                 "symfony/runtime": "self.version",
                 "symfony/security-acl": "~2.8|~3.0",
                 "twig/cssinliner-extra": "^2.12|^3",
@@ -3296,7 +3296,7 @@
             ],
             "support": {
                 "issues": "https://github.com/symfony/symfony/issues",
-                "source": "https://github.com/symfony/symfony/tree/v5.4.53"
+                "source": "https://github.com/symfony/symfony/tree/v5.4.55"
             },
             "funding": [
                 {
@@ -3316,7 +3316,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-27T08:15:55+00:00"
+            "time": "2026-10-28T18:08:38+00:00"
         },
         {
             "name": "twig/twig",
